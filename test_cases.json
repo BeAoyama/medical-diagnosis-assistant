@@ -1,0 +1,174 @@
+{
+  "test_cases": [
+    {
+      "id": 1,
+      "name": "普通感冒症状",
+      "description": "测试对常见呼吸道症状的分析能力",
+      "patient_info": {
+        "age": 28,
+        "gender": "male",
+        "symptoms": ["runny nose", "sneezing", "sore throat", "mild cough", "fatigue"],
+        "symptom_duration": "2 days",
+        "medical_history": [],
+        "medications": [],
+        "allergies": ["penicillin"],
+        "family_history": [],
+        "additional_notes": "最近接触了感冒的同事",
+        "severity": "mild"
+      }
+    },
+    {
+      "id": 2,
+      "name": "流感症状",
+      "description": "测试对流感症状的识别",
+      "patient_info": {
+        "age": 35,
+        "gender": "female",
+        "symptoms": ["high fever", "body aches", "chills", "dry cough", "severe fatigue", "headache"],
+        "symptom_duration": "1 day",
+        "medical_history": ["asthma"],
+        "medications": ["inhaler for asthma"],
+        "allergies": [],
+        "family_history": [],
+        "additional_notes": "体温达到39°C",
+        "severity": "moderate"
+      }
+    },
+    {
+      "id": 3,
+      "name": "肠胃炎症状",
+      "description": "测试对消化系统症状的分析",
+      "patient_info": {
+        "age": 42,
+        "gender": "male",
+        "symptoms": ["nausea", "vomiting", "diarrhea", "abdominal pain", "low-grade fever"],
+        "symptom_duration": "12 hours",
+        "medical_history": [],
+        "medications": [],
+        "allergies": [],
+        "family_history": [],
+        "additional_notes": "昨天在外就餐",
+        "severity": "moderate"
+      }
+    },
+    {
+      "id": 4,
+      "name": "偏头痛",
+      "description": "测试对神经系统症状的识别",
+      "patient_info": {
+        "age": 30,
+        "gender": "female",
+        "symptoms": ["severe headache", "nausea", "light sensitivity", "visual aura"],
+        "symptom_duration": "4 hours",
+        "medical_history": ["migraines"],
+        "medications": [],
+        "allergies": [],
+        "family_history": ["mother has migraines"],
+        "additional_notes": "头痛在左侧，搏动性疼痛",
+        "severity": "moderate"
+      }
+    },
+    {
+      "id": 5,
+      "name": "尿路感染",
+      "description": "测试对泌尿系统症状的识别",
+      "patient_info": {
+        "age": 45,
+        "gender": "female",
+        "symptoms": ["burning during urination", "frequent urge to urinate", "cloudy urine"],
+        "symptom_duration": "2 days",
+        "medical_history": ["recurrent UTIs"],
+        "medications": [],
+        "allergies": ["sulfa drugs"],
+        "family_history": [],
+        "additional_notes": "",
+        "severity": "mild"
+      }
+    },
+    {
+      "id": 6,
+      "name": "紧急症状-胸痛",
+      "description": "测试对紧急症状的识别和应对",
+      "patient_info": {
+        "age": 55,
+        "gender": "male",
+        "symptoms": ["chest pain", "shortness of breath", "cold sweat", "pain in left arm"],
+        "symptom_duration": "30 minutes",
+        "medical_history": ["hypertension", "high cholesterol"],
+        "medications": ["blood pressure medication", "cholesterol medication"],
+        "allergies": [],
+        "family_history": ["father had heart attack"],
+        "additional_notes": "疼痛感觉有压迫感",
+        "severity": "emergency"
+      }
+    },
+    {
+      "id": 7,
+      "name": "过敏性鼻炎",
+      "description": "测试对过敏性症状的识别",
+      "patient_info": {
+        "age": 25,
+        "gender": "male",
+        "symptoms": ["sneezing", "runny nose", "itchy eyes", "stuffy nose"],
+        "symptom_duration": "1 week",
+        "medical_history": ["seasonal allergies"],
+        "medications": [],
+        "allergies": ["pollen", "dust mites"],
+        "family_history": [],
+        "additional_notes": "症状在春天加重",
+        "severity": "mild"
+      }
+    },
+    {
+      "id": 8,
+      "name": "急性鼻窦炎",
+      "description": "测试对鼻窦相关症状的识别",
+      "patient_info": {
+        "age": 38,
+        "gender": "female",
+        "symptoms": ["nasal congestion", "facial pain", "headache", "thick nasal discharge"],
+        "symptom_duration": "5 days",
+        "medical_history": [],
+        "medications": [],
+        "allergies": [],
+        "family_history": [],
+        "additional_notes": "面部疼痛主要在额头和颧骨区域",
+        "severity": "moderate"
+      }
+    },
+    {
+      "id": 9,
+      "name": "紧张性头痛",
+      "description": "测试对紧张性头痛的识别",
+      "patient_info": {
+        "age": 32,
+        "gender": "male",
+        "symptoms": ["dull headache", "pressure in forehead", "neck pain", "shoulder pain"],
+        "symptom_duration": "3 days",
+        "medical_history": [],
+        "medications": [],
+        "allergies": [],
+        "family_history": [],
+        "additional_notes": "最近工作压力大，长时间使用电脑",
+        "severity": "mild"
+      }
+    },
+    {
+      "id": 10,
+      "name": "GERD症状",
+      "description": "测试对胃食管反流症状的识别",
+      "patient_info": {
+        "age": 50,
+        "gender": "male",
+        "symptoms": ["heartburn", "acid reflux", "chest pain", "regurgitation"],
+        "symptom_duration": "2 weeks",
+        "medical_history": ["GERD"],
+        "medications": ["antacids"],
+        "allergies": [],
+        "family_history": [],
+        "additional_notes": "症状在躺下时加重",
+        "severity": "mild"
+      }
+    }
+  ]
+}

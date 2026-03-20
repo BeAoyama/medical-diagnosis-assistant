@@ -1,0 +1,164 @@
+{
+  "diseases": [
+    {
+      "name": "Common Cold",
+      "category": "respiratory",
+      "symptoms": ["runny nose", "sneezing", "sore throat", "cough", "mild fever", "fatigue"],
+      "causes": ["viral infection", "rhinovirus"],
+      "severity": "mild",
+      "treatments": ["rest", "hydration", "over-the-counter decongestants", "pain relievers"],
+      "description": "A viral infection of the upper respiratory tract",
+      "contagious": true
+    },
+    {
+      "name": "Influenza (Flu)",
+      "category": "respiratory",
+      "symptoms": ["high fever", "body aches", "chills", "fatigue", "dry cough", "sore throat", "headache"],
+      "causes": ["influenza virus"],
+      "severity": "moderate",
+      "treatments": ["antiviral medications", "rest", "fluids", "pain relievers"],
+      "description": "A contagious respiratory illness caused by influenza viruses",
+      "contagious": true
+    },
+    {
+      "name": "COVID-19",
+      "category": "respiratory",
+      "symptoms": ["fever", "cough", "shortness of breath", "loss of taste", "loss of smell", "fatigue", "body aches"],
+      "causes": ["SARS-CoV-2 virus"],
+      "severity": "variable",
+      "treatments": ["antiviral medications", "supportive care", "monitoring for severe symptoms"],
+      "description": "Coronavirus disease 2019, a respiratory illness",
+      "contagious": true
+    },
+    {
+      "name": "Pneumonia",
+      "category": "respiratory",
+      "symptoms": ["cough", "fever", "shortness of breath", "chest pain", "fatigue", "confusion"],
+      "causes": ["bacterial infection", "viral infection", "fungal infection"],
+      "severity": "moderate to severe",
+      "treatments": ["antibiotics", "antivirals", "oxygen therapy", "rest", "fluids"],
+      "description": "Infection that inflames air sacs in one or both lungs",
+      "contagious": true
+    },
+    {
+      "name": "Acute Bronchitis",
+      "category": "respiratory",
+      "symptoms": ["persistent cough", "chest discomfort", "mild fever", "fatigue", "production of mucus"],
+      "causes": ["viral infection", "bacterial infection", "irritants"],
+      "severity": "mild to moderate",
+      "treatments": ["rest", "fluids", "cough suppressants", "humidifier"],
+      "description": "Inflammation of the bronchial tubes",
+      "contagious": true
+    },
+    {
+      "name": "Gastroenteritis",
+      "category": "gastrointestinal",
+      "symptoms": ["nausea", "vomiting", "diarrhea", "abdominal pain", "fever", "headache"],
+      "causes": ["viral infection", "bacterial infection", "parasitic infection"],
+      "severity": "mild to moderate",
+      "treatments": ["fluid replacement", "rest", "bland diet", "electrolytes"],
+      "description": "Inflammation of the stomach and intestines",
+      "contagious": true
+    },
+    {
+      "name": "Acute Appendicitis",
+      "category": "gastrointestinal",
+      "symptoms": ["abdominal pain", "pain near navel", "pain in lower right abdomen", "nausea", "vomiting", "loss of appetite", "low-grade fever", "constipation", "diarrhea"],
+      "causes": ["obstruction", "infection"],
+      "severity": "severe",
+      "treatments": ["surgery", "antibiotics"],
+      "description": "Inflammation of the appendix, requires immediate medical attention",
+      "contagious": false
+    },
+    {
+      "name": "Migraine",
+      "category": "neurological",
+      "symptoms": ["severe headache", "nausea", "vomiting", "light sensitivity", "sound sensitivity", "visual aura"],
+      "causes": ["genetic", "environmental triggers", "hormonal changes"],
+      "severity": "moderate to severe",
+      "treatments": ["pain relievers", "triptans", "preventive medications", "rest in dark room"],
+      "description": "A neurological condition characterized by intense headaches",
+      "contagious": false
+    },
+    {
+      "name": "Tension Headache",
+      "category": "neurological",
+      "symptoms": ["dull headache", "pressure in forehead", "pressure in back of head", "neck pain", "shoulder pain"],
+      "causes": ["stress", "poor posture", "muscle tension", "eye strain"],
+      "severity": "mild to moderate",
+      "treatments": ["pain relievers", "stress management", "massage", "rest"],
+      "description": "Most common type of headache, often stress-related",
+      "contagious": false
+    },
+    {
+      "name": "Urinary Tract Infection",
+      "category": "urological",
+      "symptoms": ["burning during urination", "frequent urge to urinate", "cloudy urine", "strong odor", "pelvic pain", "low-grade fever"],
+      "causes": ["bacterial infection"],
+      "severity": "mild to moderate",
+      "treatments": ["antibiotics", "increased fluid intake", "pain relievers"],
+      "description": "Infection in any part of the urinary system",
+      "contagious": false
+    },
+    {
+      "name": "Acute Myocardial Infarction (Heart Attack)",
+      "category": "cardiovascular",
+      "symptoms": ["chest pain", "chest pressure", "shortness of breath", "pain in left arm", "pain in jaw", "cold sweat", "nausea", "lightheadedness"],
+      "causes": ["blocked blood flow", "coronary artery disease"],
+      "severity": "emergency",
+      "treatments": ["emergency medical care", "angioplasty", "thrombolytics", "bypass surgery"],
+      "description": "Blockage of blood flow to the heart muscle - medical emergency",
+      "contagious": false
+    },
+    {
+      "name": "Angina Pectoris",
+      "category": "cardiovascular",
+      "symptoms": ["chest pain", "chest discomfort", "shortness of breath", "fatigue", "dizziness", "pain in shoulders", "pain in arms"],
+      "causes": ["reduced blood flow", "coronary artery disease"],
+      "severity": "moderate",
+      "treatments": ["nitroglycerin", "lifestyle changes", "medications", "procedures"],
+      "description": "Chest pain caused by reduced blood flow to the heart",
+      "contagious": false
+    },
+    {
+      "name": "Allergic Rhinitis",
+      "category": "allergy",
+      "symptoms": ["sneezing", "runny nose", "stuffy nose", "itchy eyes", "itchy nose", "watery eyes", "cough"],
+      "causes": ["allergens", "pollen", "dust mites", "pet dander"],
+      "severity": "mild",
+      "treatments": ["antihistamines", "nasal corticosteroids", "decongestants", "allergy shots"],
+      "description": "Allergic reaction causing nasal inflammation",
+      "contagious": false
+    },
+    {
+      "name": "Anxiety Disorder",
+      "category": "mental health",
+      "symptoms": ["excessive worry", "restlessness", "fatigue", "difficulty concentrating", "irritability", "muscle tension", "sleep problems"],
+      "causes": ["genetic", "environmental", "brain chemistry"],
+      "severity": "mild to severe",
+      "treatments": ["therapy", "medications", "stress management", "lifestyle changes"],
+      "description": "Mental health condition characterized by excessive anxiety",
+      "contagious": false
+    },
+    {
+      "name": "Gastroesophageal Reflux Disease (GERD)",
+      "category": "gastrointestinal",
+      "symptoms": ["heartburn", "acid reflux", "chest pain", "difficulty swallowing", "regurgitation", "sour taste"],
+      "causes": ["stomach acid", "weakened lower esophageal sphincter"],
+      "severity": "mild to moderate",
+      "treatments": ["antacids", "H2 blockers", "proton pump inhibitors", "lifestyle changes"],
+      "description": "Chronic acid reflux condition",
+      "contagious": false
+    },
+    {
+      "name": "Acute Sinusitis",
+      "category": "respiratory",
+      "symptoms": ["nasal congestion", "facial pain", "facial pressure", "loss of smell", "headache", "thick nasal discharge", "cough"],
+      "causes": ["viral infection", "bacterial infection", "allergies"],
+      "severity": "mild to moderate",
+      "treatments": ["nasal decongestants", "saline irrigation", "pain relievers", "antibiotics if bacterial"],
+      "description": "Inflammation or swelling of the tissue lining the sinuses",
+      "contagious": true
+    }
+  ]
+}

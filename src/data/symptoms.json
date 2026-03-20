@@ -1,0 +1,118 @@
+{
+  "symptoms": [
+    {
+      "name": "fever",
+      "description": "Elevated body temperature, usually indicating infection or inflammation",
+      "common_causes": ["infection", "inflammation", "heat exhaustion"],
+      "red_flags": ["fever above 103°F (39.4°C)", "fever lasting more than 3 days", "fever with stiff neck"]
+    },
+    {
+      "name": "cough",
+      "description": "Forceful expulsion of air from the lungs, often due to irritation",
+      "common_causes": ["respiratory infection", "allergies", "asthma", "GERD"],
+      "red_flags": ["coughing blood", "difficulty breathing", "chest pain"]
+    },
+    {
+      "name": "shortness of breath",
+      "description": "Difficulty breathing or feeling like you cannot get enough air",
+      "common_causes": ["lung conditions", "heart conditions", "anxiety", "anemia"],
+      "red_flags": ["severe difficulty breathing", "chest pain", "fainting"]
+    },
+    {
+      "name": "chest pain",
+      "description": "Pain or discomfort in the chest area",
+      "common_causes": ["heart problems", "lung issues", "musculoskeletal", "digestive issues"],
+      "red_flags": ["crushing chest pain", "pain spreading to arm/jaw", "shortness of breath"]
+    },
+    {
+      "name": "headache",
+      "description": "Pain in the head or upper neck",
+      "common_causes": ["tension", "migraine", "dehydration", "infection"],
+      "red_flags": ["thunderclap headache", "headache with fever and stiff neck", "headache after head injury"]
+    },
+    {
+      "name": "nausea",
+      "description": "Feeling of sickness with an inclination to vomit",
+      "common_causes": ["viral infection", "food poisoning", "pregnancy", "medications"],
+      "red_flags": ["blood in vomit", "severe abdominal pain", "signs of dehydration"]
+    },
+    {
+      "name": "vomiting",
+      "description": "Forceful expulsion of stomach contents through the mouth",
+      "common_causes": ["viral infection", "food poisoning", "motion sickness", "pregnancy"],
+      "red_flags": ["blood in vomit", "severe abdominal pain", "inability to keep fluids down"]
+    },
+    {
+      "name": "diarrhea",
+      "description": "Frequent, loose, or watery bowel movements",
+      "common_causes": ["viral infection", "bacterial infection", "food intolerance", "medications"],
+      "red_flags": ["blood in stool", "severe dehydration", "diarrhea lasting more than 1 week"]
+    },
+    {
+      "name": "abdominal pain",
+      "description": "Pain or discomfort in the stomach area",
+      "common_causes": ["infection", "inflammation", "obstruction", "digestive issues"],
+      "red_flags": ["severe pain", "pain in lower right side", "blood in stool", "vomiting blood"]
+    },
+    {
+      "name": "fatigue",
+      "description": "Feeling of tiredness or lack of energy",
+      "common_causes": ["illness", "stress", "lack of sleep", "nutritional deficiencies"],
+      "red_flags": ["sudden severe fatigue", "fatigue with chest pain", "fatigue causing fainting"]
+    },
+    {
+      "name": "sore throat",
+      "description": "Pain, scratchiness, or irritation in the throat",
+      "common_causes": ["viral infection", "bacterial infection", "allergies", "dry air"],
+      "red_flags": ["difficulty breathing", "difficulty swallowing", "drooling"]
+    },
+    {
+      "name": "runny nose",
+      "description": "Excess nasal drainage",
+      "common_causes": ["common cold", "allergies", "sinus infection"],
+      "red_flags": ["nasal discharge after head injury", "clear fluid from nose"]
+    },
+    {
+      "name": "sneezing",
+      "description": "Sudden, forceful expulsion of air through the nose and mouth",
+      "common_causes": ["allergies", "common cold", "irritants"],
+      "red_flags": []
+    },
+    {
+      "name": "body aches",
+      "description": "Muscle pain or soreness throughout the body",
+      "common_causes": ["viral infection", "flu", "physical exertion", "stress"],
+      "red_flags": ["severe muscle weakness", "inability to move limbs"]
+    },
+    {
+      "name": "loss of taste",
+      "description": "Inability to taste flavors",
+      "common_causes": ["COVID-19", "sinus infection", "aging", "medications"],
+      "red_flags": ["sudden complete loss of taste"]
+    },
+    {
+      "name": "loss of smell",
+      "description": "Inability to detect odors",
+      "common_causes": ["COVID-19", "sinus infection", "nasal polyps", "aging"],
+      "red_flags": ["sudden complete loss of smell"]
+    },
+    {
+      "name": "dizziness",
+      "description": "Feeling lightheaded, unsteady, or like the room is spinning",
+      "common_causes": ["low blood pressure", "dehydration", "inner ear issues", "medications"],
+      "red_flags": ["dizziness with chest pain", "dizziness with slurred speech", "fainting"]
+    },
+    {
+      "name": "rash",
+      "description": "Change in skin color, texture, or appearance",
+      "common_causes": ["allergic reaction", "infection", "autoimmune conditions", "medications"],
+      "red_flags": ["rash with fever", "rash with difficulty breathing", "purple spots that don't fade"]
+    },
+    {
+      "name": "joint pain",
+      "description": "Pain, discomfort, or inflammation in any joint",
+      "common_causes": ["arthritis", "injury", "infection", "autoimmune conditions"],
+      "red_flags": ["sudden severe joint pain", "joint pain with fever", "inability to move joint"]
+    }
+  ]
+}

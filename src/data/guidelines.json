@@ -1,0 +1,116 @@
+{
+  "guidelines": [
+    {
+      "name": "Fever Management Guidelines",
+      "category": "general",
+      "description": "Guidelines for assessing and managing fever in adults",
+      "keywords": ["fever", "temperature", "elevated temperature"],
+      "recommendations": [
+        "Temperature above 100.4°F (38°C) is considered fever",
+        "Seek immediate care for fever above 103°F (39.4°C)",
+        "Emergency care needed for fever with stiff neck, confusion, or difficulty breathing",
+        "Hydration and rest are recommended for mild fevers",
+        "Acetaminophen or ibuprofen may help reduce fever and discomfort"
+      ],
+      "source": "General Medical Guidelines"
+    },
+    {
+      "name": "Chest Pain Emergency Guidelines",
+      "category": "cardiovascular",
+      "description": "Emergency assessment guidelines for chest pain",
+      "keywords": ["chest pain", "chest pressure", "heart attack", "cardiac"],
+      "recommendations": [
+        "Chest pain with shortness of breath, sweating, or pain radiating to arm/jaw requires emergency care",
+        "Call emergency services immediately for suspected heart attack",
+        "Do not drive yourself to the hospital if having heart attack symptoms",
+        "Chewing aspirin may help if not allergic",
+        "Time is critical - seek care within minutes of symptom onset"
+      ],
+      "source": "Cardiac Emergency Guidelines"
+    },
+    {
+      "name": "Respiratory Distress Guidelines",
+      "category": "respiratory",
+      "description": "Guidelines for assessing breathing difficulty",
+      "keywords": ["breathing", "shortness of breath", "dyspnea", "respiratory"],
+      "recommendations": [
+        "Seek emergency care for severe difficulty breathing",
+        "Immediate care needed if lips or face turn blue",
+        "Emergency care if breathing stops or person becomes unresponsive",
+        "Urgent care for worsening shortness of breath with activity",
+        "Monitor oxygen saturation if available"
+      ],
+      "source": "Respiratory Assessment Guidelines"
+    },
+    {
+      "name": "Headache Assessment Guidelines",
+      "category": "neurological",
+      "description": "Guidelines for evaluating headache severity",
+      "keywords": ["headache", "migraine", "head pain"],
+      "recommendations": [
+        "Emergency care for thunderclap headache (sudden, severe)",
+        "Urgent care for headache with fever and stiff neck",
+        "Seek care for headache after head injury",
+        "Medical evaluation recommended for new, severe, or changing headaches",
+        "Rest, hydration, and OTC pain relievers for tension headaches"
+      ],
+      "source": "Neurological Assessment Guidelines"
+    },
+    {
+      "name": "Gastrointestinal Emergency Guidelines",
+      "category": "gastrointestinal",
+      "description": "Guidelines for GI symptoms requiring urgent care",
+      "keywords": ["abdominal pain", "vomiting", "diarrhea", "appendicitis"],
+      "recommendations": [
+        "Right lower quadrant abdominal pain requires urgent evaluation for appendicitis",
+        "Blood in vomit or stool requires medical evaluation",
+        "Severe abdominal pain requires urgent care",
+        "Signs of dehydration (dry mouth, dark urine, dizziness) need attention",
+        "Persistent vomiting or diarrhea requires medical evaluation"
+      ],
+      "source": "Gastrointestinal Assessment Guidelines"
+    },
+    {
+      "name": "Infection Control Guidelines",
+      "category": "infectious disease",
+      "description": "General guidelines for preventing spread of infection",
+      "keywords": ["infection", "contagious", "prevention", "hygiene"],
+      "recommendations": [
+        "Wash hands frequently with soap and water",
+        "Cover coughs and sneezes",
+        "Isolate when symptomatic to prevent spread",
+        "Complete full course of prescribed antibiotics",
+        "Update vaccinations as recommended"
+      ],
+      "source": "Infection Prevention Guidelines"
+    },
+    {
+      "name": "Allergic Reaction Guidelines",
+      "category": "allergy",
+      "description": "Guidelines for managing allergic reactions",
+      "keywords": ["allergy", "anaphylaxis", "allergic reaction"],
+      "recommendations": [
+        "Emergency care for anaphylaxis (difficulty breathing, swelling)",
+        "Use epinephrine auto-injector if prescribed and available",
+        "Identify and avoid allergens",
+        "Antihistamines for mild allergic reactions",
+        "Seek medical evaluation for recurrent allergies"
+      ],
+      "source": "Allergy Management Guidelines"
+    },
+    {
+      "name": "Mental Health Crisis Guidelines",
+      "category": "mental health",
+      "description": "Guidelines for mental health emergencies",
+      "keywords": ["anxiety", "depression", "suicidal", "crisis"],
+      "recommendations": [
+        "Call emergency services or crisis line for suicidal thoughts",
+        "Seek immediate help for severe anxiety or panic attacks",
+        "Do not leave person alone if suicidal",
+        "Remove access to means of harm",
+        "Follow up with mental health professional"
+      ],
+      "source": "Mental Health Emergency Guidelines"
+    }
+  ]
+}
